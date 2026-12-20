@@ -522,3 +522,37 @@ footer {
     transition-duration: .01ms !important;
   }
 }
+
+/* BOTÓN DE MÚSICA */
+.music-toggle {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 1000;
+
+  padding: 11px 20px;
+  border: 2px solid white;
+  border-radius: 25px;
+
+  background: transparent;
+  color: white;
+
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Cuando la música está activa */
+.music-toggle.active {
+  background: #28a745;
+  border-color: #28a745;
+  color: white;
+}
+
+/* Efecto al pasar el mouse */
+.music-toggle:hover {
+  transform: scale(1.05);
+}
