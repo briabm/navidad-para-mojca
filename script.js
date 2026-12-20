@@ -1,4 +1,3 @@
-
 const welcome = document.getElementById("welcome");
 const site = document.getElementById("site");
 
@@ -66,3 +65,5 @@ allAudios.forEach((audio) => {
         otherAudio.pause();
       }
     });
+  });
+});
