@@ -1,189 +1,67 @@
 
-<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#f8e5eb">
-  <title>Una Navidad para Mojca ❤️</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <div class="snow" aria-hidden="true"></div>
-
-  <!-- Pantalla de entrada -->
-  <section id="welcome" class="screen welcome">
-    <div class="gift">🎁</div>
-    <p class="eyebrow">UN REGALITO HECHO CON AMOR</p>
-    <h1>Para mi Mojca</h1>
-    <p class="intro">Hay algo esperándote debajo de este pequeño regalo...</p>
-    <div class="password-box">
-      <label for="password">¿Te acordás de nuestra fecha?</label>
-      <input id="password" type="password" maxlength="5" placeholder="DD/MM">
-      <button id="unlockButton">Abrir mi regalo ✨</button>
-      <p id="passwordMessage" class="message"></p>
-    </div>
-    <span class="tiny">Pista: el día que comenzó nuestra historia ❤️</span>
-  </section>
-
-  <!-- Contenido principal -->
-  <main id="site" class="hidden">
-    <header class="hero">
-      <div class="hero-stars">✦　♡　✧　♡　✦</div>
-      <p class="eyebrow">NAVIDAD 2026</p>
-      <h1>Para mi Mojca</h1>
-      <p class="hero-subtitle">Una pequeña colección de nosotros.</p>
-      <a class="scroll-link" href="#letter">Descubrí tu regalo ↓</a>
-      <div class="hero-decoration">❄️ ✨ 🎄 ✨ ❄️</div>
-    </header>
-
-    <nav class="nav">
-      <a href="#letter">La carta</a>
-      <a href="#memories">Recuerdos</a>
-      <a href="#surprises">Sorpresas</a>
-      <a href="#future">Nuestro futuro</a>
-    </nav>
-
-    <section id="letter" class="section">
-      <p class="eyebrow">UNAS PALABRAS PARA VOS</p>
-      <h2>Mi querido Mojca 💌</h2>
-      <article class="letter paper">
-        <p>Mi amor,</p>
-        <p>Si estás leyendo esto, significa que finalmente llegó la Navidad y que tenés un pequeño regalo mío esperándote. Quería hacer algo distinto, algo que pudieras guardar y volver a visitar cuando me extrañes.</p>
-        <p>A veces pienso en lo increíble que es que nuestra historia haya empezado en un lugar tan inesperado: aquel campo de trigo en VRChat. Quién iba a imaginar que de una situación tan casual terminaríamos construyendo algo tan importante para los dos.</p>
-        <p>También me acuerdo de aquel volcán, de cuando te sinceraste conmigo y de los nervios de esos primeros días. Y nunca voy a olvidar octubre, cuando por fin pude verte en persona. Todavía recuerdo el viaje en taxi, lo nerviosos que estábamos y cómo terminaste apoyando tu cabeza en mi hombro. Es uno de esos recuerdos que quisiera poder repetir una y otra vez.</p>
-        <p>Me encanta tu forma de ser: lo cariñoso, lo tierno, lo gracioso y lo paciente que sos. Me encanta compartir tonterías con vos, reírnos por cualquier cosa y hasta recordar nuestro legendario “JUAS JUAS JUAS JUAAAAAS”. Me hacés feliz incluso cuando estamos lejos.</p>
-        <p>Ojalá pronto ya no tengamos que conformarnos con una pantalla. Sueño con despertar a tu lado, desayunar juntos, salir a caminar de la mano y tener un hogar al que los dos podamos llamar nuestro. Quiero que podamos viajar, conocer París, tener nuestras mascotas y construir todos esos planes que tantas veces imaginamos.</p>
-        <p>Gracias por formar parte de mi vida, por elegirme y por hacer que la distancia valga la pena. Esta Navidad no puedo darte todos los abrazos que quisiera, pero sí puedo recordarte cuánto significás para mí.</p>
-        <p>Feliz Navidad, mi Mojca. Espero que este regalo te saque una sonrisa.</p>
-        <p class="signature">Con todo mi amor,<br>Tu viejo. ❤️</p>
-      </article>
-      <div class="audio-card">
-        <p>🎧 Un mensajito mío para vos</p>
-        <audio controls preload="none">
-          <source src="audio/audio-01.mp3" type="audio/mpeg">
-          Tu navegador no puede reproducir este audio.
-        </audio>
-      </div>
-    </section>
-
-    <section id="memories" class="section alternate">
-      <p class="eyebrow">PEDACITOS DE NUESTRA HISTORIA</p>
-      <h2>Nuestros recuerdos 📸</h2>
-      <p class="section-intro">Cada foto guarda un momento que me gustaría volver a vivir.</p>
-
-      <div class="memory-grid">
-        <figure class="polaroid">
-          <img src="images/foto-01.jpg" alt="Un recuerdo nuestro" loading="lazy">
-          <figcaption>Un pedacito de nosotros ❤️</figcaption>
-        </figure>
-        <figure class="polaroid tilted">
-          <img src="images/foto-02.jpg" alt="Un recuerdo juntos" loading="lazy">
-          <figcaption>De esos momentos que guardo</figcaption>
-        </figure>
-        <figure class="polaroid">
-          <img src="images/foto-03.jpg" alt="Una foto de nosotros" loading="lazy">
-          <figcaption>Vos y yo ✨</figcaption>
-        </figure>
-        <figure class="polaroid tilted">
-          <img src="images/foto-04.jpg" alt="Un momento compartido" loading="lazy">
-          <figcaption>Mi persona favorita</figcaption>
-        </figure>
-        <figure class="polaroid">
-          <img src="images/foto-05.jpg" alt="Un recuerdo especial" loading="lazy">
-          <figcaption>Un recuerdo especial</figcaption>
-        </figure>
-        <figure class="polaroid tilted">
-          <img src="images/foto-06.jpg" alt="Otro recuerdo nuestro" loading="lazy">
-          <figcaption>Y muchos más por venir...</figcaption>
-        </figure>
-      </div>
-
-      <div class="audio-card">
-        <p>🎧 ¿Te acordás de todo esto?</p>
-        <audio controls preload="none">
-          <source src="audio/audio-02.mp3" type="audio/mpeg">
-        </audio>
-      </div>
-    </section>
-
-    <section id="surprises" class="section">
-      <p class="eyebrow">PORQUE TODAVÍA HAY MÁS</p>
-      <h2>Pequeñas sorpresas 🎀</h2>
-      <p class="section-intro">Abrí cada cajita. Algunas son tiernas y otras... bueno, son muy nuestras.</p>
-
-      <div class="surprise-grid">
-        <button class="surprise-card" data-message="Porque incluso a la distancia encontrás la forma de hacerme sentir acompañado. ❤️">
-          <span>💗</span><strong>Una razón</strong><small>Para sonreír</small>
-        </button>
-        <button class="surprise-card" data-message="Porque tu risa es contagiosa y nuestras tonterías nunca pasan de moda. JUAS JUAS JUAS JUAAAAAS.">
-          <span>😂</span><strong>Un recuerdo</strong><small>Muy nuestro</small>
-        </button>
-        <button class="surprise-card" data-message="Porque sos una persona increíble, incluso cuando no te das cuenta. Nunca te olvides de eso.">
-          <span>⭐</span><strong>Un recordatorio</strong><small>Para vos</small>
-        </button>
-      </div>
-      <p id="surpriseMessage" class="surprise-message" aria-live="polite"></p>
-
-      <div class="secret">
-        <p class="eyebrow">¿CREÍAS QUE YA HABÍA TERMINADO?</p>
-        <h3>Hay una última foto escondida...</h3>
-        <button id="secretButton">Revelar la sorpresa 👀</button>
-        <div id="secretReveal" class="hidden secret-reveal">
-          <img src="images/sorpresa.jpg" alt="La foto sorpresa">
-          <h3>JAJAJAJA ¿QUÉ ESPERABAS ENCONTRAR, MOJCA? 😭</h3>
-        </div>
-      </div>
-
-      <div class="audio-card">
-        <p>🎧 Algo que quería decirte</p>
-        <audio controls preload="none">
-          <source src="audio/audio-03.mp3" type="audio/mpeg">
-        </audio>
-      </div>
-    </section>
-
-    <section id="future" class="section alternate">
-      <p class="eyebrow">TODAVÍA NOS QUEDA TANTO</p>
-      <h2>Nuestro futuro 🏡</h2>
-      <p class="section-intro">No sé exactamente cómo será cada día, pero sí sé que quiero compartir muchos de ellos con vos.</p>
-      <div class="future-list">
-        <div>🏡 <span>Un hogar que sea nuestro.</span></div>
-        <div>☕ <span>Desayunar juntos sin mirar el reloj.</span></div>
-        <div>🐾 <span>Una casa llena de mascotas.</span></div>
-        <div>🗼 <span>Conocer París y recorrer el mundo.</span></div>
-        <div>💍 <span>Construir nuestra vida juntos.</span></div>
-        <div>❤️ <span>Seguir eligiéndonos, día tras día.</span></div>
-      </div>
-      <div class="audio-card">
-        <p>🎧 Un poquito de lo que sueño con vos</p>
-        <audio controls preload="none">
-          <source src="audio/audio-04.mp3" type="audio/mpeg">
-        </audio>
-      </div>
-    </section>
-
-    <section class="final-section">
-      <div class="final-stars">✧ ✦ ✧</div>
-      <p class="eyebrow">Y PARA TERMINAR...</p>
-      <h2>Un último mensajito</h2>
-      <p>Quiero que escuches esto hasta el final.</p>
-      <div class="final-audio">
-        <audio controls preload="none">
-          <source src="audio/audio-final.mp3" type="audio/mpeg">
-        </audio>
-      </div>
-      <div class="big-love">TE AMO, MOJCA. ❤️</div>
-      <p class="final-note">Feliz Navidad. Por esta y por todas las que nos esperan.</p>
-      <div class="final-stars">♡　❄️　♡</div>
-    </section>
-
-    <footer>
-      Hecho con muchísimo amor, para vos. ❤️
-      <br><small>08/05 — Nuestra historia</small>
-    </footer>
-  </main>
-
-  <script src="script.js"></script>
-</body>
-</html>
+<div class="memory-grid">
+  <figure class="polaroid">
+    <img src="images/foto-01.jpg" alt="Nuestro recuerdo 1" loading="lazy">
+    <figcaption>Un comienzo especial ❤️</figcaption>
+  </figure>
+  <figure class="polaroid tilted">
+    <img src="images/foto-02.jpg" alt="Nuestro recuerdo 2" loading="lazy">
+    <figcaption>Mi lugar favorito</figcaption>
+  </figure>
+  <figure class="polaroid">
+    <img src="images/foto-03.jpg" alt="Nuestro recuerdo 3" loading="lazy">
+    <figcaption>Vos y yo ✨</figcaption>
+  </figure>
+  <figure class="polaroid tilted">
+    <img src="images/foto-04.jpg" alt="Nuestro recuerdo 4" loading="lazy">
+    <figcaption>Un abrazo que guardo</figcaption>
+  </figure>
+  <figure class="polaroid">
+    <img src="images/foto-05.jpg" alt="Nuestro recuerdo 5" loading="lazy">
+    <figcaption>Juntos, como me gusta</figcaption>
+  </figure>
+  <figure class="polaroid tilted">
+    <img src="images/foto-06.jpg" alt="Nuestro recuerdo 6" loading="lazy">
+    <figcaption>Una sonrisa para recordar</figcaption>
+  </figure>
+  <figure class="polaroid">
+    <img src="images/foto-07.jpg" alt="Nuestro recuerdo 7" loading="lazy">
+    <figcaption>Mi persona favorita</figcaption>
+  </figure>
+  <figure class="polaroid tilted">
+    <img src="images/foto-08.jpg" alt="Nuestro recuerdo 8" loading="lazy">
+    <figcaption>Un momento nuestro 💗</figcaption>
+  </figure>
+  <figure class="polaroid">
+    <img src="images/foto-09.jpg" alt="Nuestro recuerdo 9" loading="lazy">
+    <figcaption>De esos días inolvidables</figcaption>
+  </figure>
+  <figure class="polaroid tilted">
+    <img src="images/foto-10.jpg" alt="Nuestro recuerdo 10" loading="lazy">
+    <figcaption>Siempre vos</figcaption>
+  </figure>
+  <figure class="polaroid">
+    <img src="images/foto-11.jpg" alt="Nuestro recuerdo 11" loading="lazy">
+    <figcaption>Una foto especial</figcaption>
+  </figure>
+  <figure class="polaroid tilted">
+    <img src="images/foto-12.jpg" alt="Nuestro recuerdo 12" loading="lazy">
+    <figcaption>Los dos ❤️</figcaption>
+  </figure>
+  <figure class="polaroid">
+    <img src="images/foto-13.jpg" alt="Nuestro recuerdo 13" loading="lazy">
+    <figcaption>Un recuerdo más</figcaption>
+  </figure>
+  <figure class="polaroid tilted">
+    <img src="images/foto-14.jpg" alt="Nuestro recuerdo 14" loading="lazy">
+    <figcaption>Mi compañero</figcaption>
+  </figure>
+  <figure class="polaroid">
+    <img src="images/foto-15.jpg" alt="Nuestro recuerdo 15" loading="lazy">
+    <figcaption>Qué lindo coincidir</figcaption>
+  </figure>
+  <figure class="polaroid tilted">
+    <img src="images/foto-16.jpg" alt="Nuestro recuerdo 16" loading="lazy">
+    <figcaption>Y los que todavía nos esperan ✨</figcaption>
+  </figure>
+</div>
